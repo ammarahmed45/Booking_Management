@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="BookIt/BookIt.csproj" />
+  <Project Path="BookIt.Api/BookIt.Api.csproj" />
+  <Project Path="D:/Net/BookIt/BookIt.Application/BookIt.Application.csproj" />
+  <Project Path="D:/Net/BookIt/BookIt.Domain/BookIt.Domain.csproj" />
+  <Project Path="D:/Net/BookIt/BookIt.Infrastructure/BookIt.Infrastructure.csproj" />
+  <Project Path="D:/Net/BookIt/BookIt.Tests/BookIt.Tests.csproj" />
+  <Project Path="D:/Net/BookIt/BookIt/BookIt.csproj" />
 </Solution>

@@ -15,6 +15,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\BookIt.Application\BookIt.Application.csproj" />
+    <ProjectReference Include="..\BookIt.Domain\BookIt.Domain.csproj" />
+    <ProjectReference Include="..\BookIt.Infrastructure\BookIt.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 

@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\BookIt.Application\BookIt.Application.csproj" />
+    <ProjectReference Include="..\BookIt.Infrastructure\BookIt.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>
