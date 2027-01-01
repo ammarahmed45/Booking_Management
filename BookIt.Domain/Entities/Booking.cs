@@ -10,7 +10,7 @@ namespace BookIt.Domain.Entities
     {
         public string UserId { get; set; } = string.Empty;
 
-        public int ResourceId { get; set; }
+        public Guid ResourceId { get; set; }
 
         public DateTime StartDate { get; set; }
 

@@ -11,7 +11,7 @@ namespace BookIt.Domain.Entities
 
         public string AssetTag { get; private set; } = string.Empty;
 
-        public int CategoryId { get; private set; }
+        public Guid CategoryId { get; private set; }
 
         public Category Category { get; private set; } = null!;
 
