@@ -1,4 +1,5 @@
 using BookIt.Infrastructure;
+using BookIt.Infrastructure.Data.Seed;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,6 +9,8 @@ builder.Services.AddOpenApi();
 builder.Services.AddInfrastructure(builder.Configuration);
 
 var app = builder.Build();
+
+await IdentitySeeder.SeedRoleAsync(app.Services);
 
 if (app.Environment.IsDevelopment())
 {
