@@ -1,4 +1,6 @@
-﻿using BookIt.Infrastructure.Data;
+﻿using BookIt.Application.Interface;
+using BookIt.Infrastructure.Authentication;
+using BookIt.Infrastructure.Data;
 using BookIt.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -21,6 +23,11 @@ public static class DependencyInjection
             .AddIdentity<ApplicationUser, ApplicationRole>()
             .AddEntityFrameworkStores<ApplicationDbContext>()
             .AddDefaultTokenProviders();
+
+        //jwt
+        services.Configure<JwtSettings>(configuration.GetSection("jwtSettings"));
+        services.AddScoped<IJwtService,JwtService>();
+
 
         return services;
     }
